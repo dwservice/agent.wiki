@@ -18,7 +18,11 @@ Centos: yum groupinstall 'Development Tools'
 ```
 
 ###### Mac
+<<<<<<< HEAD
 If g++/make are not If g++/make are not already present, install xcode.present, install xcode.
+=======
+If g++/make are not If g++/make are not already present, install xcode.
+>>>>>>> branch 'master' of https://github.com/dwservice/agent.wiki.git
 
 ###### Window
 - Download [Mingw-w64](https://mingw-w64.org) version [64bit](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/8.1.0/threads-win32/sjlj/) or [32bit](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/8.1.0/threads-win32/sjlj/).
