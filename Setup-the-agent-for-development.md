@@ -28,7 +28,7 @@ If g++/make are not If g++/make are not already present, install xcode.
 #### Install Eclipse
 - Download and install Java [jdk11](https://www.oracle.com/technetwork/java/javase/downloads/index.html).
 - Download and install from [Eclipse](https://www.eclipse.org/downloads/packages/) web site the Eclipse IDE 2018/12 for Enterprise Java Developers.
-- Open Eclipse and create a new workspace (e.g. c:\dwservice).
+- Open Eclipse and create a new Workspace (e.g. c:\dwservice).
 
 ![Eclipse Create Workspace](images/eclipse-create-workspace.png)
 
