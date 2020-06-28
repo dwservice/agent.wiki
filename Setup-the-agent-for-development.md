@@ -32,6 +32,12 @@ If g++/make are not If g++/make are not already present, install xcode.
 
 ![Eclipse Create Workspace](images/eclipse-create-workspace.png)
 
+- Configure Eclipse Workspace
+
+![Eclipse Config Workspace](images/eclipse-config-workspace1.png)
+
+![Eclipse Config Workspace](images/eclipse-config-workspace2.png)
+
 - Open Eclipse Marketplace.
 
 ![Eclipse Open Marketplace](images/eclipse-open-marketplace.png)
