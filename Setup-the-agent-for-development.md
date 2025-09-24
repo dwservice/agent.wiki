@@ -1,11 +1,11 @@
 This document explain all steps in order to set up IDE and start the agent for development.
 
-#### Install python2.7
+#### Install python3
 ###### Linux
 Usually in Linux it is already present or you can download it from the software repository. In alternative you can compile it by [source](https://www.python.org/downloads/).
 
 ###### Windows an Mac
-Download from [python](https://www.python.org/downloads/) website the last version of python2.7. Follow step of installer. 
+Download from [python](https://www.python.org/downloads/) website the last version of python3. Follow step of installer. 
 
 
 #### Install g++/make
@@ -58,7 +58,7 @@ If g++/make are not If g++/make are not already present, install xcode.
 
 ![Eclipse Open Prospective](images/eclipse-python-config1.png)
 
-- Choose python execute from installation path of python2.7, then click "Apply and Close".
+- Choose python execute from installation path of python3, then click "Apply and Close".
 
 ![Eclipse Open Prospective](images/eclipse-python-config2.png)
 
